@@ -1,0 +1,13 @@
+Project 1 Repository:
+https://github.com/SampathSagar-git/tts-optimization-project.git
+
+Project 2 Repository:
+https://github.com/SampathSagar-git/CodeAlpha_DataRedundancyRemovalSystem.git
+
+Project 3 Repository:
+https://github.com/SampathSagar-git/Deep_Dive_Analysis_Dashboard.git
+
+Project 4 Repository:
+https://github.com/SampathSagar-git/Data_Storytelling_Statistical_Validation.git
+
+   
